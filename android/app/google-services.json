@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "887520057938",
+    "project_id": "shozey-store",
+    "storage_bucket": "shozey-store.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:887520057938:android:6deace32d467167a9b5d8b",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTnK_JGnlo7oMRhHGObL7lE_rpIA0y2Hs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
